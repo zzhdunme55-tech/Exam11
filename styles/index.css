@@ -1,0 +1,855 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Rufina:wght@400;700&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    font-family: 'Rufina', sans-serif;
+}
+p {
+    font-family: 'Lato', sans-serif;
+    font-size: 24px;
+    color: #4D4D4D;
+}
+a {
+    text-decoration: none;
+    color: #000;
+}
+section {
+    width: 100%;
+    height: auto;
+    padding: 0 90px;
+}
+img {
+    display: block;
+}
+button {
+	cursor: pointer;
+}
+:focus {
+    border: none;
+    outline: none;
+}
+::placeholder {
+    font-family: 'Lato', sans-serif;
+    font-size: 24px;
+}
+
+header {
+    width: 100%;
+    height: auto;
+    background-color: #233000;
+    z-index: 100;
+    padding: 0 138px;
+}
+.pseudo-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    font-family: 'Lato', sans-serif;
+    padding: 46px 64px 47px 64px;
+    color: #fff;
+}
+.pseudo-header img {
+    display: flex;
+    align-items: center;
+}
+nav .pseudo-nav {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+
+}
+nav .pseudo-nav li a {
+    font-family: 'Inter', sans-serif;
+    font-size: 16px;
+    text-decoration: none;
+    color: #fff;
+    padding: 10px;
+}
+nav .pseudo-nav li a:hover {
+	text-decoration: underline;
+}
+.main, .main div{
+    background-color: #233000;
+}
+
+.healthy{
+    width: 100%;
+    height: auto;
+    padding-top: 95px;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 69px;
+
+    background-color: #233000;
+    color: #fff;
+}
+.healthy p, .others-1 p {
+    color: #fff;
+}
+.eat-1 {
+    display: flex;
+    gap: 40.33px;
+}
+.eat-1 img {
+   height: 219.96px;
+   width: auto;
+}
+.healthy .txt-1 {
+    margin-bottom: 250px;
+}
+.healthy .txt-1 h2 {
+    font-weight: bold;
+    font-size: 113px;
+    margin-bottom: 50px;
+}
+
+.others-1 {
+    width: 100%;
+    height: auto;
+    padding: 280px 0 222px 0;
+
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    align-content: space-between;
+
+    color: #fff;
+}
+.others-1 .start-to, .others-1 .none-1 {
+    background: #233000;
+    display: inline-block;
+}
+.others-1 .start-to .txt-2 h2{
+    margin: 54px 0;
+    font-weight: bold;
+    font-size: 68px;
+}
+.others-1 .none-1 {
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+}
+.others-1 .none-1 img {
+	align-self: flex-end;
+}
+.others-1 .none-1 .txt-3 {
+    padding-bottom: 84px;
+	display: flex;
+	justify-content: flex-end;
+
+}
+.menu {
+    display: grid;
+    grid-template-areas: 
+        "ar1ea1 ar1ea1"
+        "ar1ea2 ar1ea3"
+        "ar1ea4 ar1ea5";
+    padding-top: 176px;
+    position: relative;
+}
+.ar1ea1 {
+    grid-area: ar1ea1;
+}
+.ar1ea2 {
+    grid-area: ar1ea2;
+}
+.ar1ea3{
+    grid-area: ar1ea3;
+}
+.ar1ea4 {
+    grid-area: ar1ea4;
+}
+.ar1ea5 {
+    grid-area: ar1ea5;
+}
+
+.menu .title-1 {
+    width: 532px;
+    height: auto;
+    margin-bottom: 158px;
+}
+.menu .title-1 h2 {
+    font-size: 108px;
+    font-family: bold;
+    margin-bottom: 18px;
+}
+.menu-element {
+    width: 792px;
+    height: auto;
+    display: inline-block;
+
+    margin: 0 60px 108px 0;
+}
+.menu-element .price {
+    display: flex;
+    justify-content: flex-end;
+
+    border-bottom: dotted 2px #000;
+}
+.menu-element .price h2 {
+    font-weight: bold;
+    font-size: 48px;
+}
+.menu-element .title-2 h2 {
+    font-size: 68px;
+    font-weight: bold;
+    margin: 24px 0;
+}
+.menu img {
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 0;
+}
+
+.excellent {
+	padding-top: 90px;
+	padding-bottom: 90px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 64px;
+    position: relative;
+    background-color: #EBF0E4;
+}
+.excellent .txt-5 h2 {
+    font-size: 108px;
+    font-weight: bold;
+    margin: 120px 0 18px 0;
+	
+}
+.excellent .img-2 img {
+    z-index: 0;
+}
+.excellent .zatichka {
+    position: absolute;
+    left: 8%;
+    top: 6%;
+    z-index: 1;
+}
+
+.premium {
+    padding: 207px 0;
+
+    display: flex;
+    justify-content: space-around;
+}
+.premium .card-1 {
+    width: 508px;
+    height: auto;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.premium .card-1 img {
+    width: 184px;
+    height: auto;
+}
+.premium .card-1 .txt-6 h2 {
+    font-weight: bold;
+    font-size: 48px;
+
+    margin: 39px 0;
+}
+
+.fashion {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.fashion .fashion-img-1, .fashion .fashion-img-2 {
+    display: flex;
+    justify-content: flex-end;
+    align-items: flex-start;
+    
+    width: 750px;
+    height: 750px;
+}
+.fashion-img-1 {
+    background-image: url(../medias/big/11.png);
+	background-size: cover;
+    margin-right: 60px;
+}
+.fashion-img-2 {
+    background-image: url(../medias/big/3.png);
+	background-size: cover;
+}
+.fashion-img-1 button, .fashion-img-2 button {
+    margin: 12px;
+    padding: 7px 53px;
+
+    background: #5E6600;
+    color: #fff;
+    border: none;
+    font-size: 26px;
+
+    cursor: pointer;
+}
+.fashion-img-1 button:hover, .fashion-img-2 button:hover {
+    background-color: #778104;
+}
+
+.none-2 {
+    display: inline-block;
+    padding: 68px 72px;
+    margin-bottom: 105px;
+}
+.none-2 .prof {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+.none-2 .prof p {
+    font-size: 18px;
+    color: #5E6600;
+    margin-left: 14px;
+}
+.none-2 .txt-7 {
+    padding: 48px 0;
+}
+.none-2 .txt-7 h2{
+    font-size: 48px;
+    font-weight: bold;
+    padding-bottom: 10px;
+
+    border-bottom: dotted 2px #000;
+}
+.none-2 a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #000;
+}
+.none-2 a:hover {
+    color: #5E6600;
+}
+
+.calories {
+    padding-top: 128px;
+}
+.calories .txt-8 {
+    text-align: center;
+    margin-bottom: 128px;
+}
+.calories .txt-8 h2 {
+    font-size: 108px;
+    font-weight: bold;
+}
+.calories .cards {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    margin-bottom: 128px;
+}
+.calories .cards .card-2 {
+    width: 508px;
+    height: 710px;
+}
+.card-2-1 {
+    background-image: url(../medias/big/7.png);
+	background-size: cover;
+}
+.card-2-2 {
+    background-image: url(../medias/big/5.png);
+	background-size: cover;
+}
+.card-2-3 {
+    background-image: url(../medias/big/6.png);
+	background-size: cover;
+}
+.card-2 .txt-9 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 48px 40px;
+
+    cursor: pointer;
+
+    font-size: 38px;
+    font-weight: bold;
+}
+.card-2 .txt-9:hover {
+    color: #5E6600;
+}
+
+footer {
+    background-color: #233000;
+    color: #fff;
+}
+footer p {
+    color: #fff;
+}
+footer .none-3 {
+    display: flex;
+    align-items: center;
+    gap: 202px;
+    padding: 128px 138px;
+}
+footer .none-3 .title-3 h2 {
+    font-size: 68px;
+    font-weight: bold;
+}
+footer .none-3 .txt-10 h2 {
+    font-size: 48px;
+    font-weight: bold;
+}
+footer .none-3 .txt-10 p {
+    font-size: 18px;
+}
+footer .none-3 .txt-10 .bebebe{
+    padding: 55px 0 28px 0;
+}
+footer .none-3 form {
+    display: inline-block;
+}
+footer .none-3 form h2 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 55px;
+}
+footer .none-3 form .btns {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+footer .none-3 form .btns input {
+    width: 352px;
+    height: 65px;
+    padding-left: 20px;
+
+    border: solid 2px #fff;
+    background-color: #233000;
+
+    color: #fff;
+    font-family: 'Lato', sans-serif;
+    font-size: 24px;
+}
+footer .none-3 form .btns button {
+    width: auto;
+    height: 65px;
+
+    padding: 0 30px;
+    border-radius: 0;
+    border: none;
+    background-color: #5E6600;
+
+    font-size: 28px;
+    font-weight: bold;
+    font-family: 'Rufina', sans-serif;
+    color: #fff;
+}
+footer .none-3 form .btns button:hover {
+    background-color: #778104;
+}
+footer .none-3 form p {
+    margin-top: 15px;
+    font-size: 14px;
+}
+footer .none-4 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: dotted 2px #fff;
+    padding: 58px;
+}
+footer .none-4 .logos a i {
+    color: #fff;
+    margin-right: 10px;
+}
+/* Теперь этот лес пренадлежит Ксавию, войдешь в него - и погрузишся в кошмар. */
+
+/* @media (width < 1600px) {
+	
+} */
+@media (width < 1422px) {
+	.main h2, .main p {
+		text-align: center;
+	}
+	.healthy .txt-1 h2{
+		font-size: 98px;
+	}
+	.healthy .txt-1 {
+		margin-bottom: 190px;
+	}
+	.healthy .img-1 {
+		display: flex;
+		align-items: flex-end;
+	}
+	.healthy .img-1 img {
+		height: 559px;
+		width: auto;
+	}
+	.eat-1 {
+		justify-content: center;
+	}
+	.others-1 {
+		padding-top: 150px;
+	}
+	
+	
+	.excellent {
+		grid-template-columns: 1fr;
+		justify-items: center;
+	}
+	.excellent h2 {
+		text-align: center;
+	}
+	.excellent img, .zatichka {
+		width: 80%;
+		height: auto;
+	}
+	.premium {
+		flex-direction: column;
+		align-items: center;
+		gap: 60px;
+	}
+	.fashion {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+		gap: 60px;
+	}
+	.fashion .fashion-img-1, .fashion .fashion-img-2 {
+		height: 375px;
+		width: 750px;
+	}
+	.none-2 {
+		margin: 0;
+		padding: 50px 0;
+	}
+	.none-2 .prof {
+		flex-direction: column;
+		align-items: center;
+	}
+	.none-2 .txt-7 h2 {
+		font-size: 38px;
+	}
+	.none-2 .txt-7 p {
+		text-align: center;
+	}
+	.calories .txt-8 h2 {
+		font-size: 88px;
+	}
+	.calories .cards {
+		flex-direction: column;
+		align-items: center;
+		gap: 60px;
+	}
+	.calories .cards .card-2 {
+		width: 508px;
+		height: 236px;
+	}
+	footer .none-3 {
+		flex-direction: column;
+		gap: 45px;
+	}
+	footer .none-3 .txt-10 {
+		text-align: center;
+	}
+	footer .none-3 form {
+		align-items: center;
+		text-align: center;
+	}
+	footer .none-4 {
+		flex-direction: column;
+		gap: 20px;
+		text-align: center;
+	}
+	footer .none-4 .logos a i {
+		font-size: 30px;
+		margin-right: 20px;
+	}
+	.healthy {
+		grid-template-columns: 1fr;
+		justify-items: center;
+	}
+	.others-1 {
+		grid-template-columns: 1fr;
+		justify-items: center;
+	}
+	.others-1 .none-1 .txt-3 {
+		display: block;
+	}
+	.others-1 .none-1 img {
+		align-self: center;
+	}
+	.start-to {
+		padding-bottom: 50px;
+		border-bottom: dashed 2px #fff;
+	}
+	.none-1 {
+		padding-top: 50px;
+	}
+	.main-img-flexible {
+		width: 85%;
+		height: auto;
+	}
+	.img-1 {
+		display: grid;
+		grid-template-columns: 1fr;
+		justify-items: center;
+	}
+	/* Обязательно решить эту проблему */
+	.none-1 {
+		display: flex;
+		align-content: center;
+	}
+	.none-1 .txt-3 {
+		justify-content: center;
+		align-items: center;
+	}
+	.none-1 .txt-3 p {
+		justify-self: center;
+	}
+
+	.menu img {
+		opacity: 0.7;
+	}
+	.menu-element .title-2 h2 {
+		font-size: 55px;
+		text-align: center;
+	}
+	.menu {
+		grid-template-areas: 
+			"ar1ea1"
+			"ar1ea2"
+			"ar1ea3"
+			"ar1ea4"
+			"ar1ea5";
+		justify-content: center;
+		justify-items: center;
+	}
+	.menu-element {
+		margin-right: 0;
+	}
+	.menu-element .price {
+		justify-content: center;
+	}
+	.fashion .fashion-img-1, .fashion .fashion-img-2 {
+		width: 500px;
+	}
+	.none-2 .txt-7 h2 {
+		font-size: 24px;
+	}
+	.none-2 {
+		display: flex;
+		flex-direction: column;
+	}
+	.none-2 a {
+		align-self: center;
+	}
+}
+/* @media (width < 1000px) {
+	
+}*/@media (width < 768px) {
+	section {
+		padding-left: 0;
+		padding-right: 0;
+	}
+	body .container .main .healthy .main-wuth-spices .txt-1 h2{
+		font-size: 68px;
+	}
+	.healthy .eat-1 img {
+		width: 70%;
+		height: auto;
+	}
+	.start-to img {
+		/* Теперь это истинный ад)) */
+		width: 100%;
+		height: auto;
+	}
+	.menu img {
+		display: none;
+	}
+	.menu 
+	.menu .title-1 h2 {
+		font-size: 68px;
+	}
+	.menu-element {
+		padding-bottom: 30px;
+		background-color: #EBF0E4;
+	}
+	.menu .menu-element .title-2 h2 {
+		font-size: 38px;
+	}
+	.menu .menu-element .txt-4 p {
+		font-size: 18px;
+		text-align: center;
+	}
+	.txt-5 p {
+		text-align: center;
+		
+		padding: 0 30px;
+		font-size: 20px;
+	}
+	
+	.calories .txt-8 h2 {
+		font-size: 50px;
+	}
+	.pseudo-header {
+		justify-content: center;
+	}
+	.pseudo-header img {
+		display: none;
+	}
+	.excellent img {
+		width: 80%;
+		height: auto;
+	}
+	.excellent .txt-5 h2 {
+		font-size: 48px;
+		border-bottom: dotted 2px #000;
+	}
+	.img-2 {
+		display: flex;
+		justify-content: center;
+	}
+	.fashion-img-1 {
+		margin-right: 0;
+	} 
+}
+@media (width < 450px) {
+	p {
+		font-family: 'Lato', sans-serif;
+		font-size: 14px;
+		color: #4D4D4D;
+	}
+	h2 {
+		font-size: 30px;
+	}
+	.menu .title-1 {
+		text-align: center;
+	}
+	.menu .menu-element {
+		width: 100%;
+	}
+	footer .none-3 .title-3 h2 {
+		text-align: center;
+		font-size: 50px;
+	}
+	footer .none-3 form .btns {
+		flex-direction: column;
+		align-items: stretch;
+	}
+	body .container .main .healthy .main-wuth-spices .txt-1 h2 {
+    	font-size: 30px;
+		margin-bottom: 20px;
+  	}
+	nav .pseudo-nav {
+		text-align: center;
+		list-style: none;
+		flex-direction: column;
+		gap: 10px;
+	}
+	.healthy .img-1 img {
+		height: 200px;
+		width: auto;
+  	}
+	.others-1 .start-to .txt-2 h2 {
+		margin: 10px 0;
+		font-weight: bold;
+		font-size: 30px;
+	}
+	.others-1 {
+		padding: 20px 0;
+	}
+	.start-to {
+		padding-bottom: 10px;
+	}
+	.others-1 .none-1 {
+		padding: 10px 0;
+	}
+	.healthy {
+		padding: 10px;
+	}
+	header {
+		padding: 0;
+	}
+	.pseudo-header {
+		padding: 10px 0 20px 0;
+	}
+	.healthy .txt-1 {
+		margin-bottom: 20px;
+	}
+	.menu .title-1 h2 {
+		font-size: 45px;
+		font-family: bold;
+		margin-bottom: 18px;
+	}
+	.menu-element .price h2 {
+		font-weight: bold;
+		font-size: 30px;
+	}
+	.menu .menu-element .title-2 h2 {
+    	font-size: 28px;
+  	}
+	.menu {
+		padding: 30px;
+	}
+	.menu .menu-element {
+		margin: 20px;
+		padding-bottom: 0;
+	}
+	.menu .title-1 {
+    	margin-bottom: 20px;
+  	}
+	.excellent {
+		padding: 20px 0;
+	}
+	.excellent .txt-5 h2 {
+		margin: 18px 0 18px 0;
+		font-size: 30px;
+	}
+	.txt-5 p {
+		font-size: 14px;
+	}
+	.menu .menu-element .txt-4 p {
+		font-size: 14px;
+		padding-bottom: 10px;
+	}
+	.premium {
+		padding: 20px;
+	}
+	.premium .card-1 img {
+		width: 100px;
+		height: auto;
+	}
+	.premium .card-1 .txt-6 h2 {
+		font-size: 30px;
+		margin: 10px 0;
+	}
+	.fashion .fashion-img-1, .fashion .fashion-img-2 {
+		width: 200px;
+		height: 200px;
+		justify-content: center;
+	}
+	.fashion-img-1 button, .fashion-img-2 button {
+		font-size: 20px;
+		padding: 7px 20px;
+	}
+	.none-2 .txt-7 h2 {
+		text-align: center;
+	}
+	.none-2 .prof p {
+		font-size: 18px;
+		text-align: center;
+	}
+	.none-2 {
+		padding: 0;
+	}
+	.none-2 .txt-7 {
+		padding: 20px;
+	}
+	.calories {
+		padding: 30px 0;
+		padding-top: 50px;
+	}
+	.calories .txt-8 h2 {
+		font-size: 30px;
+	}
+}
