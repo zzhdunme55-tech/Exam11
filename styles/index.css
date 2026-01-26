@@ -715,7 +715,7 @@ footer .none-4 .logos a i {
 }
 @media (width < 450px) {
 	.healthy .main-wuth-spices .eat-1 img {
-		width: 50px;
+		width: 65px;
 		height: auto;
 	}
 	.calories .cards .card-2 {
@@ -807,6 +807,8 @@ footer .none-4 .logos a i {
 	.menu .menu-element {
 		margin: 20px 0;
 		padding-bottom: 0;
+		width: auto;
+		height: 160px;
 	}
 	.menu .title-1 {
     	margin-bottom: 20px;
