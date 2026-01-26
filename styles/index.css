@@ -714,7 +714,7 @@ footer .none-4 .logos a i {
 	} 
 }
 @media (width < 450px) {
-	.healty .main-wuth-spices .eat1 img {
+	.healthy .main-wuth-spices .eat-1 img {
 		height: 100%;
 		width: auto;
 	}
@@ -725,7 +725,7 @@ footer .none-4 .logos a i {
 		display: flex;
 		align-content: center;
 	}
-	.calories .cards .card-2 .txt-9 {
+	.calories .cards .card-2 .txt-9{
 		font-size: 30px;
 		padding: 10px;
 	}
