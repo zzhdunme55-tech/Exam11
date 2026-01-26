@@ -714,6 +714,19 @@ footer .none-4 .logos a i {
 	} 
 }
 @media (width < 450px) {
+	.healty .main-wuth-spices .eat1 img {
+		height: 100%;
+		width: auto;
+	}
+	.calories .cards .card-2 {
+		width: 100%;
+		height: 200px;
+		padding: 0 10px;
+	}
+	.calories .cards .card-2 .txt-9 {
+		font-size: 30px;
+		padding: 10px;
+	}
 	p {
 		font-family: 'Lato', sans-serif;
 		font-size: 14px;
@@ -852,4 +865,5 @@ footer .none-4 .logos a i {
 	.calories .txt-8 h2 {
 		font-size: 30px;
 	}
+
 }
