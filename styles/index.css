@@ -740,9 +740,7 @@ footer .none-4 .logos a i {
 	.menu .title-1 {
 		text-align: center;
 	}
-	.menu .menu-element {
-		width: 100%;
-	}
+	
 	footer .none-3 .title-3 h2 {
 		text-align: center;
 		font-size: 50px;
@@ -807,7 +805,7 @@ footer .none-4 .logos a i {
 		padding: 30px;
 	}
 	.menu .menu-element {
-		margin: 20px;
+		margin: 20px 0;
 		padding-bottom: 0;
 	}
 	.menu .title-1 {
