@@ -715,8 +715,8 @@ footer .none-4 .logos a i {
 }
 @media (width < 450px) {
 	.healthy .main-wuth-spices .eat-1 img {
-		height: 100%;
-		width: auto;
+		width: 100%;
+		height: auto;
 	}
 	.calories .cards .card-2 {
 		width: 100%;
